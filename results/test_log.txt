@@ -1,0 +1,21 @@
+test_bad_file (test_engine.EngineTests.test_bad_file) ... ok
+test_empty_file (test_engine.EngineTests.test_empty_file) ... ok
+test_generator_draft (test_engine.EngineTests.test_generator_draft) ... ok
+test_generator_fallback (test_engine.EngineTests.test_generator_fallback) ... ok
+test_large_chunk (test_engine.EngineTests.test_large_chunk) ... ok
+test_pdf_pages (test_engine.EngineTests.test_pdf_pages) ... ok
+test_query (test_engine.EngineTests.test_query) ... ok
+test_six_docs (test_engine.EngineTests.test_six_docs) ... ok
+test_txt (test_engine.EngineTests.test_txt) ... ok
+test_unknown (test_engine.EngineTests.test_unknown) ... ok
+test_ask (test_web.WebTest.test_ask) ... ok
+test_cross_origin (test_web.WebTest.test_cross_origin) ... ok
+test_home (test_web.WebTest.test_home) ... ok
+test_status (test_web.WebTest.test_status) ... ok
+test_unsupported (test_web.WebTest.test_unsupported) ... ok
+test_upload_and_reset (test_web.WebTest.test_upload_and_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.563s
+
+OK

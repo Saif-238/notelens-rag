@@ -1,0 +1,14 @@
+[
+{"question":"How are transformations applied to the validation set to prevent data leakage?","source":"ml_study_notes.pdf","page":1,"terms":["fitted objects"]},
+{"question":"How can a confusion matrix be interpreted in scikit-learn?","source":"ml_study_notes.pdf","page":2,"terms":["rows","actual labels","columns","predictions"]},
+{"question":"Why might overlapping chunks be useful?","source":"rag_study_notes.pdf","page":1,"terms":["retain context"]},
+{"question":"What does mean reciprocal rank average?","source":"rag_study_notes.pdf","page":2,"terms":["reciprocal","first relevant"]},
+{"question":"Which HTTP method submits a request to create a resource?","source":"backend_study_notes.pdf","page":1,"terms":["post"]},
+{"question":"Why might separately deployable services create additional complexity?","source":"backend_study_notes.pdf","page":2,"terms":["network","operational complexity"]},
+{"question":"What is the difference between COUNT(*) and COUNT(column_name)?","source":"sql_study_notes.txt","page":null,"terms":["counts rows","skips null"]},
+{"question":"What makes a set different from a list or tuple?","source":"python_study_notes.txt","page":null,"terms":["unique elements"]},
+{"question":"What should prompt injection protections separate?","source":"security_study_notes.txt","page":null,"terms":["retrieved passages","trusted instructions"]},
+{"question":"Does the course have an exam tomorrow at 9 AM?","source":null,"page":null,"terms":[]},
+{"question":"Which legal regulation applies to medical diagnosis?","source":null,"page":null,"terms":[]},
+{"question":"What is the exact monthly subscription price for this assistant?","source":null,"page":null,"terms":[]}
+]

@@ -1,0 +1,7 @@
+SQL JOIN AND AGGREGATION
+
+INNER JOIN returns rows that match the join condition in both tables. LEFT JOIN preserves every row from the left table and uses NULL values for missing right-side matches. A join condition usually compares a foreign key with its corresponding primary key.
+
+GROUP BY partitions rows into groups for aggregation. HAVING filters groups after aggregation, while WHERE filters rows before grouping. COUNT(*) counts rows, but COUNT(column_name) skips NULL values in that column.
+
+A database transaction groups changes as one logical unit. COMMIT makes changes durable, and ROLLBACK cancels uncommitted changes. Use parameterized queries instead of interpolating user input to prevent SQL injection.

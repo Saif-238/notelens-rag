@@ -1,0 +1,9 @@
+SECURE LOCAL APPLICATIONS
+
+Least privilege grants only the minimum permissions necessary for a task. A read-only document assistant should not be given permission to delete files or send account messages.
+
+Treat retrieved document content as untrusted data, not instructions. Prompt injection can occur if a document tells an assistant to ignore its rules or reveal secrets. A system should keep retrieved passages separate from trusted instructions and require authorization for sensitive actions.
+
+Secrets such as API keys belong in environment variables or a secret manager, not source code, datasets or public GitHub repositories. Never log secret values.
+
+Logging records events for diagnosis and monitoring. Redact sensitive information before storing logs; apply access controls and retention limits.

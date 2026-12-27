@@ -1,0 +1,19 @@
+question,source,expected_page,first_relevant_rank,recall_at_3,phrase_coverage,abstained,mode,answer,citations
+How are transformations applied to the validation set to prevent data leakage?,ml_study_notes.pdf,1,1,True,True,False,extractive,"Data leakage occurs when information unavailable at inference enters training. [ml_study_notes.pdf, page 1]
+Fit scalers, imputation and PCA only on training data; transform validation and test data with those fitted objects. [ml_study_notes.pdf, page 1]
+The training set estimates model parameters. [ml_study_notes.pdf, page 1]","ml_study_notes.pdf, page 1"
+How can a confusion matrix be interpreted in scikit-learn?,ml_study_notes.pdf,2,1,True,False,False,extractive,"A confusion matrix compares true labels with predicted labels. [ml_study_notes.pdf, page 2]","ml_study_notes.pdf, page 2"
+Why might overlapping chunks be useful?,rag_study_notes.pdf,1,1,True,True,False,extractive,"Overlapping chunks can retain context across a split. [rag_study_notes.pdf, page 1]","rag_study_notes.pdf, page 1"
+What does mean reciprocal rank average?,rag_study_notes.pdf,2,1,True,True,False,extractive,"Mean reciprocal rank averages the reciprocal of the first relevant item's rank. [rag_study_notes.pdf, page 2]","rag_study_notes.pdf, page 2"
+Which HTTP method submits a request to create a resource?,backend_study_notes.pdf,1,1,True,True,False,extractive,"POST submits data to create a resource or trigger an operation. [backend_study_notes.pdf, page 1]
+DELETE requests removal of a resource. [backend_study_notes.pdf, page 1]
+HTTP GET reads a resource and should not change server state. [backend_study_notes.pdf, page 1]","backend_study_notes.pdf, page 1"
+Why might separately deployable services create additional complexity?,backend_study_notes.pdf,2,1,True,True,False,extractive,"Microservices split a system into separately deployable services but introduce network and operational complexity. [backend_study_notes.pdf, page 2]","backend_study_notes.pdf, page 2"
+What is the difference between COUNT(*) and COUNT(column_name)?,sql_study_notes.txt,,1,True,True,False,extractive,"COUNT(*) counts rows, but COUNT(column_name) skips NULL values in that column. [sql_study_notes.txt, section 3]","sql_study_notes.txt, section 3"
+What makes a set different from a list or tuple?,python_study_notes.txt,,1,True,True,False,extractive,"A tuple is ordered but immutable. [python_study_notes.txt, section 2]
+A list is an ordered mutable collection. [python_study_notes.txt, section 2]
+A set stores unique elements and does not promise positional order. [python_study_notes.txt, section 2]","python_study_notes.txt, section 2"
+What should prompt injection protections separate?,security_study_notes.txt,,1,True,False,False,extractive,"Prompt injection can occur if a document tells an assistant to ignore its rules or reveal secrets. [security_study_notes.txt, section 3]","security_study_notes.txt, section 3"
+Does the course have an exam tomorrow at 9 AM?,,,0,False,,True,abstain,I could not find enough information in the indexed notes to answer that question.,
+Which legal regulation applies to medical diagnosis?,,,0,False,,True,abstain,I could not find enough information in the indexed notes to answer that question.,
+What is the exact monthly subscription price for this assistant?,,,0,False,,True,abstain,I could not find enough information in the indexed notes to answer that question.,

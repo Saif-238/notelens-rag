@@ -1,0 +1,7 @@
+PYTHON PRACTICE GUIDE
+
+A list is an ordered mutable collection. A tuple is ordered but immutable. A set stores unique elements and does not promise positional order. A dictionary associates keys with values.
+
+A function encapsulates reusable behavior. The return statement sends a value to the caller; print displays a value on the console but returns None.
+
+A generator yields values lazily rather than creating an entire list up front. The yield keyword suspends the function so iteration can continue later. Generators can save memory when processing a large collection.

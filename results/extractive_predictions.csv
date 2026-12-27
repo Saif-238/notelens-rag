@@ -1,0 +1,32 @@
+question,source,expected_page,first_relevant_rank,recall_at_3,phrase_coverage,abstained,mode,answer,citations
+Which split is reserved for final evaluation?,ml_study_notes.pdf,1,1,True,True,False,extractive,"Reserve the test set for the final unbiased evaluation; never tune a model against the test results. [ml_study_notes.pdf, page 1]","ml_study_notes.pdf, page 1"
+Why use macro F1 for class imbalance?,ml_study_notes.pdf,1,1,True,True,False,extractive,"Macro F1 calculates the F1-score for each class and averages them with equal weight. [ml_study_notes.pdf, page 1]
+For imbalanced classification, report macro F1 and accuracy. [ml_study_notes.pdf, page 1]","ml_study_notes.pdf, page 1"
+On which split should PCA be fitted to avoid leakage?,ml_study_notes.pdf,1,1,True,True,False,extractive,"Fit scalers, imputation and PCA only on training data; transform validation and test data with those fitted objects. [ml_study_notes.pdf, page 1]","ml_study_notes.pdf, page 1"
+What are remedies when a model is overfitting?,ml_study_notes.pdf,2,1,True,True,False,extractive,"Early stopping, regularization, augmentation and simpler models are common remedies. [ml_study_notes.pdf, page 2]
+Overfitting appears when training performance improves but validation performance worsens. [ml_study_notes.pdf, page 2]","ml_study_notes.pdf, page 2"
+What is precision in classification?,ml_study_notes.pdf,2,2,True,False,True,abstain,I could not find enough information in the indexed notes to answer that question.,
+What does chunking achieve in document retrieval?,rag_study_notes.pdf,1,2,True,True,False,extractive,"Chunking divides large documents into manageable passages. [rag_study_notes.pdf, page 1]","rag_study_notes.pdf, page 1"
+What should a citation point to?,rag_study_notes.pdf,1,1,True,True,False,extractive,"Citations should point to the original document and page, not merely a generated summary. [rag_study_notes.pdf, page 1]","rag_study_notes.pdf, page 1"
+What does TF-IDF give a bigger weight to?,rag_study_notes.pdf,2,1,True,True,False,extractive,"TF-IDF assigns bigger weights to words that are frequent in one document but uncommon in the collection. [rag_study_notes.pdf, page 2]","rag_study_notes.pdf, page 2"
+How is recall at k measured?,rag_study_notes.pdf,2,1,True,True,False,extractive,"Recall at k measures whether a relevant source appears among the top k retrieved items. [rag_study_notes.pdf, page 2]","rag_study_notes.pdf, page 2"
+Which HTTP method reads a resource without changing server state?,backend_study_notes.pdf,1,1,True,True,False,extractive,"HTTP GET reads a resource and should not change server state. [backend_study_notes.pdf, page 1]","backend_study_notes.pdf, page 1"
+What does HTTP status 403 mean?,backend_study_notes.pdf,1,1,True,True,False,extractive,"HTTP status 200 indicates success, 201 indicates creation, 400 indicates a bad request, 401 indicates missing or invalid authentication, and 403 indicates a forbidden action. [backend_study_notes.pdf, page 1]","backend_study_notes.pdf, page 1"
+What distinguishes a modular monolith from microservices?,backend_study_notes.pdf,2,1,True,False,False,extractive,"A modular monolith is a single deployable application with distinct internal modules. [backend_study_notes.pdf, page 2]","backend_study_notes.pdf, page 2"
+What does a C4 container diagram show?,backend_study_notes.pdf,2,1,True,True,False,extractive,"The C4 model describes system context, containers, components and code diagrams. [backend_study_notes.pdf, page 2]
+A container diagram shows running applications and data stores plus their relationships. [backend_study_notes.pdf, page 2]","backend_study_notes.pdf, page 2"
+How does HAVING differ from WHERE in SQL?,sql_study_notes.txt,,1,True,False,True,abstain,I could not find enough information in the indexed notes to answer that question.,
+What does ROLLBACK do to database changes?,sql_study_notes.txt,,1,True,True,False,extractive,"A database transaction groups changes as one logical unit. [sql_study_notes.txt, section 4]
+COMMIT makes changes durable, and ROLLBACK cancels uncommitted changes. [sql_study_notes.txt, section 4]","sql_study_notes.txt, section 4"
+What does the Python return statement do?,python_study_notes.txt,,1,True,True,False,extractive,"The return statement sends a value to the caller; print displays a value on the console but returns None. [python_study_notes.txt, section 3]","python_study_notes.txt, section 3"
+Why can Python generators save memory?,python_study_notes.txt,,1,True,False,False,extractive,"Generators can save memory when processing a large collection. [python_study_notes.txt, section 4]","python_study_notes.txt, section 4"
+What does least privilege grant?,security_study_notes.txt,,1,True,True,False,extractive,"Least privilege grants only the minimum permissions necessary for a task. [security_study_notes.txt, section 2]","security_study_notes.txt, section 2"
+What should be done with sensitive information before storing logs?,security_study_notes.txt,,1,True,True,False,extractive,"Redact sensitive information before storing logs; apply access controls and retention limits. [security_study_notes.txt, section 5]","security_study_notes.txt, section 5"
+How should retrieved document content be treated to address prompt injection?,security_study_notes.txt,,1,True,True,False,extractive,"Treat retrieved document content as untrusted data, not instructions. [security_study_notes.txt, section 3]
+Prompt injection can occur if a document tells an assistant to ignore its rules or reveal secrets. [security_study_notes.txt, section 3]","security_study_notes.txt, section 3"
+When was the Eiffel Tower built?,,,0,False,,True,abstain,I could not find enough information in the indexed notes to answer that question.,
+Who won the 2024 Formula One championship?,,,0,False,,True,abstain,I could not find enough information in the indexed notes to answer that question.,
+What is the speed of light in a vacuum?,,,0,False,,True,abstain,I could not find enough information in the indexed notes to answer that question.,
+What is the price of GPT-4 for one million tokens?,,,0,False,,True,abstain,I could not find enough information in the indexed notes to answer that question.,
+How many layers does BERT-large have?,,,0,False,,True,abstain,I could not find enough information in the indexed notes to answer that question.,
+What are the exact limits for the PostgreSQL database connection pool?,,,0,False,,True,abstain,I could not find enough information in the indexed notes to answer that question.,

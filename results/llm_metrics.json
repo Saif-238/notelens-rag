@@ -1,0 +1,9 @@
+{
+  "answerable_questions": 20,
+  "out_of_scope_questions": 6,
+  "recall_at_3": 1.0,
+  "mean_reciprocal_rank": 0.95,
+  "answer_phrase_coverage": 0.4,
+  "answerable_response_rate": 0.9,
+  "out_of_scope_abstention_rate": 1.0
+}

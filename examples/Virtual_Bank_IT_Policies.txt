@@ -1,0 +1,27 @@
+VIRTUAL BANK — IT SUPPORT POLICIES
+Version 1.0 | Fictional training document for NoteLens and the Bank Helpdesk Agent.
+These rules are invented for a portfolio demonstration; they are not the policies of a real bank.
+
+1. Supported branches and tickets
+Virtual Bank supports branches A01, A02, and A03. Every support ticket must include the branch ID, a short description of the issue, and the name of the affected system. If any required detail is missing, the helpdesk should ask the employee for clarification before routing the ticket.
+
+2. Internet and network problems
+The Network Support team handles internet outages, slow network connections, and Wi-Fi problems. If a branch loses all network connectivity, the ticket is high priority. The Network Support team should acknowledge a branch-wide outage within 15 minutes.
+
+3. Application problems
+Application Support handles errors in the banking application, failed login attempts in business applications, and system crashes. Employees should provide the application name and error message. They should never share their passwords or one-time verification codes with the helpdesk.
+
+4. Printer and hardware problems
+Hardware Support handles printers, scanners, monitors, and workstations. A broken printer at one workstation is normally a low-priority ticket if another working printer is available. The employee should include the printer asset ID in the ticket.
+
+5. Password reset and account access
+The IT Service Desk handles password reset requests. An employee who forgets a password must submit an account recovery request through the official internal service desk and complete identity verification. Employees must never send their password or one-time verification code to any person.
+
+6. Suspicious emails and cybersecurity
+The Security Operations team handles suspicious emails, phishing reports, and potential security incidents. Employees should report suspicious emails using the bank's approved security reporting channel. Do not click suspicious links, open unexpected attachments, or forward the message to unauthorized recipients.
+
+7. Human approval and ticket submission
+The AI Helpdesk Agent may classify a request and prepare a draft ticket. All draft tickets must remain pending review until an authorized human reviewer approves them. The AI Helpdesk Agent cannot submit a ticket, reset a password, or change account access on its own.
+
+8. Data protection
+Do not enter customer account numbers, banking credentials, passwords, verification codes, or personal customer records into the demo AI application. Use synthetic or anonymized data for training and testing.
